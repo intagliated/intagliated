@@ -3,7 +3,7 @@
 
 I am Maria Paul T
 
-I'm a PostGraduate in Data Science from [Chennai Mathematical Instituite](https://www.cmi.ac.in).
+I'm a Postgraduate in Data Science from [Chennai Mathematical Instituite](https://www.cmi.ac.in).
 
 <br>
 <br>
