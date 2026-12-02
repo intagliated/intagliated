@@ -1,9 +1,11 @@
-# Hi there !
+# hi there!
 
 
 I am Maria Paul T
 
-Msc in Data Science  [Chennai Mathematical Instituite](https://www.cmi.ac.in).
+Postgraduate in Data Science from [Chennai Mathematical Instituite](https://www.cmi.ac.in). <br>
+<br>
+
 
 <br>
 <br>
